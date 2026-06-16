@@ -18,12 +18,12 @@ export default function HeroSection() {
         backgroundRepeat: "no-repeat",
       }}
     >
-      <div className="mx-auto grid max-w-[1440px] overflow-hidden md:grid-cols-[1fr_1.25fr]">
+      <div className="mx-auto grid max-w-[1440px] overflow-hidden md:grid-cols-[1.1fr_1.25fr]">
         {/* Left content */}
 
         <div className="flex flex-col justify-center px-8 py-20 md:px-24">
           <p className="section-eyebrow mb-4">Live queue times, near you</p>
-          <h1 className="max-w-xl text-[44px] font-black leading-none text-primary md:text-[72px]">
+          <h1 className="max-w-xl text-[44px] font-black leading-none text-primary md:text-[64px]">
             Just Q Skip It !!!
           </h1>
           <p className="mt-6 max-w-lg text-[18px] leading-8 text-muted">
