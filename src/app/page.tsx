@@ -111,7 +111,7 @@ export default function Home() {
 
       <HeroSection />
 
-      <section className="bg-white py-10">
+      {/* <section className="bg-white py-10">
         <div className="container-q text-center">
           <p className="mb-6  font-medium text-muted">
             Official partner of these companies
@@ -124,7 +124,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <section className="container-q py-16 text-center">
         <p className="section-eyebrow">How it works</p>
