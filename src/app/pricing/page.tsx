@@ -1,6 +1,6 @@
 "use client"
 import Link from "next/link";
-import { useState } from "react";
+import { ReactNode, useState } from "react";
 import { CircleCheckIcon, PlusIcon } from "@/components/icons";
 import { buttonClasses } from "@/components/ui/button";
 import { SiteFooter } from "@/components/site-footer";

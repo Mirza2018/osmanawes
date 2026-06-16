@@ -9,23 +9,22 @@ import {
   Building,
   ChevronRightIcon,
   Cpu,
+  LucideIcon,
   MapPin,
   Star,
   Ticket,
   User,
   Zap,
 } from "lucide-react";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
 
-const partners = [
-  AllImages.layers,
-  AllImages.syphus,
-  AllImages.circooles,
-  AllImages.catalog,
-  AllImages.quotient,
+type Venue = [
+  string, // venue
+  number, // rating
+  number, // distance
+  StaticImageData | string, // image
 ];
-
 const steps = [
   [
     "Find a venue",
@@ -43,25 +42,70 @@ const steps = [
     Star,
   ],
 ];
-const steps2 = [
+type Step2 = [string, LucideIcon];
+const steps2: Step2[] = [
   ["Skip the queue", Zap],
   ["Exclusive discounts", Ticket],
   ["Earn rewards points", Star],
   ["Instant digital code", MapPin],
 ];
 
+
+
+type FeatureCard = {
+  icon: LucideIcon;
+  color: string;
+  title: string;
+  items: string[];
+};
+
+const featureCards: FeatureCard[] = [
+  {
+    icon: User,
+    color: "#75B3FF",
+    title: "For Customers",
+    items: [
+      "Customer education",
+      "Queue discovery",
+      "Pass purchasing",
+      "Rewards & points",
+    ],
+  },
+  {
+    icon: Building,
+    color: "#F59E0B",
+    title: "For Businesses",
+    items: [
+      "Onboarding system",
+      "Subscription management",
+      "Operational tools",
+      "Analytics & finance",
+    ],
+  },
+  {
+    icon: Cpu,
+    color: "#22C55E",
+    title: "The Technology",
+    items: [
+      "Real-time queue engine",
+      "Sensor integration",
+      "GPS validation",
+      "Live status monitoring",
+    ],
+  },
+];
 const testimonials = [
   '"Saved me 45 minutes at my favourite restaurant."',
   '"We\'ve added a whole new revenue stream overnight."',
   '"The dashboard is incredibly easy to use."',
 ];
 
-const venues = [
-  ["Burger House", "4.8", "0.8", AllImages.burger],
-  ["Night Club X", "4.5", "1.2", AllImages.burger],
-  ["The Taco Stand", "4.8", "0.3", AllImages.burger],
-  ["Coffee Roasters", "4.8", "1.2", AllImages.burger],
-  ["Burger House", "4.8", "1.5", AllImages.burger],
+const venues: Venue[] = [
+  ["Burger House", 4.8, 1.2, AllImages.burger],
+  ["Night Club X", 4.5, 1.2, AllImages.burger],
+  ["The Taco Stand", 4.8, 0.3, AllImages.burger],
+  ["Coffee Roasters", 4.8, 1.2, AllImages.burger],
+  ["Burger House", 4.8, 1.5, AllImages.burger],
 ];
 
 export default function Home() {
@@ -132,17 +176,25 @@ export default function Home() {
           Queue smarter in 3 steps
         </h2>
         <div className="mt-12 grid gap-8 md:grid-cols-3">
-          {steps.map(([title, description, Icon]) => (
-            <div className="space-y-4" key={title + description}>
-              <div className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-white text-primary">
-                <Icon size={22} className="" />
+          {steps.map((step, index) => {
+            const title = step[0] as string;
+            const description = step[1] as string;
+            const Icon = step[2] as React.ElementType;
+
+            return (
+              <div className="space-y-4" key={index}>
+                <div className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-white text-primary">
+                  <Icon size={22} />
+                </div>
+
+                <h3 className="text-[18px] font-black text-title">{title}</h3>
+
+                <p className="mx-auto max-w-xs text-[14px] leading-6 text-muted">
+                  {description}
+                </p>
               </div>
-              <h3 className="text-[18px] font-black text-title">{title}</h3>
-              <p className="mx-auto max-w-xs text-[14px] leading-6 text-muted">
-                {description}
-              </p>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
@@ -255,37 +307,40 @@ export default function Home() {
           Live venues on Q Skip
         </h2>
         <div className="mt-8 flex flex-wrap  gap-5">
-          {venues.map(([venue, ratting, distance, image], index) => (
+          {venues.map(([venue, rating, distance, image], index) => (
             <article
-              className="overflow-hidden rounded-lg bg-white text-left soft-shadow min-w-60" // ← fixed minimum width
               key={index}
+              className="overflow-hidden rounded-lg bg-white text-left soft-shadow min-w-60"
             >
               <div className="h-28 bg-gray-100">
-                {" "}
-                {/* Better to give it a background if image fails */}
                 <Image
                   src={image}
                   alt={venue}
+                  width={400}
+                  height={200}
                   className="h-full w-full object-cover"
                 />
               </div>
+
               <div className="p-4">
                 <h3 className="font-bold text-title">{venue}</h3>
-                <div className="text-xs text-review flex items-center gap-1">
+
+                <div className="flex items-center gap-1 text-xs text-review">
                   Restaurant
-                  <div className="size-1 bg-[#E5E7EB] rounded-full text-xs"></div>
+                  <div className="size-1 rounded-full bg-[#E5E7EB]" />
                   <StarIcon
                     fill="currentColor"
                     className="text-[#F59E0B]"
-                    key={index}
                     size={11}
                   />
-                  {ratting}
+                  {rating}
                 </div>
+
                 <p className="text-xs text-review">{distance}mi away</p>
+
                 <Link
-                  className="mt-3 block text-[11px] font-bold text-primary bg-[#75B3FF1A] px-2 py-1 w-fit rounded-sm"
                   href="#"
+                  className="mt-3 block w-fit rounded-sm bg-[#75B3FF1A] px-2 py-1 text-[11px] font-bold text-primary"
                 >
                   Pass available
                 </Link>
@@ -304,10 +359,10 @@ export default function Home() {
             Every pass comes with exclusive benefits.
           </p>
           <div className="mt-9 grid gap-5 md:grid-cols-4 ">
-            {steps2.map(([title, Icon]) => (
+            {steps2.map(([title, Icon], index) => (
               <div
                 className="space-y-4 bg-white border border-[#E5E7EB] py-6 rounded-lg"
-                key={title}
+                key={index + 1}
               >
                 <div className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[#75B3FF1A] text-primary ">
                   <Icon size={22} className="" />
@@ -330,45 +385,15 @@ export default function Home() {
           operations.
         </p>
         <div className="mt-10 grid gap-6 text-left md:grid-cols-3">
-          {[
-            [
-              User,
-              "#75B3FF",
-              "For Customers",
-              "Customer education",
-              "Queue discovery",
-              "Pass purchasing",
-              "Rewards & points",
-            ],
-            [
-              Building,
-              "#F59E0B",
-              "For Businesses",
-              "Onboarding system",
-              "Subscription management",
-              "Operational tools",
-              "Analytics & finance",
-            ],
-            [
-              Cpu,
-              "#22C55E",
-              "The Technology",
-              "Real-time queue engine",
-              "Sensor integration",
-              "GPS validation",
-              "Live status monitoring",
-            ],
-          ].map(([Icon, color, title, ...items]) => (
+          {featureCards.map(({ icon: Icon, color, title, items }) => (
             <article
               className="rounded-[8px] bg-white p-8 soft-shadow"
               key={title}
             >
-              <Icon
-                className={` mb-6 text-current`}
-                size={24}
-                style={{ color }}
-              />
+              <Icon className="mb-6 text-current" size={24} style={{ color }} />
+
               <h3 className="text-[18px] font-black text-title">{title}</h3>
+
               <ul className="mt-5 space-y-3 text-[14px] text-muted">
                 {items.map((item) => (
                   <li className="flex items-center gap-2" key={item}>

@@ -47,14 +47,14 @@ const schema = z.object({
     .min(10, "Bio must be at least 10 characters")
     .max(300, "Bio must be 300 characters or fewer"),
   coverPhoto: z
-    .custom<File | null>()
-    .refine((f) => f !== null, "Cover photo is required")
+    .custom<File>()
+    .refine((file) => file instanceof File, "Cover photo is required")
     .refine(
-      (f) => !f || f.size <= MAX_FILE_SIZE,
+      (file) => file.size <= MAX_FILE_SIZE,
       "File must be 5 MB or smaller",
     )
     .refine(
-      (f) => !f || ACCEPTED_TYPES.includes(f.type),
+      (file) => ACCEPTED_TYPES.includes(file.type),
       "Only PNG or JPEG files are accepted",
     ),
 });
@@ -82,7 +82,7 @@ export default function BusinessDetailsPage() {
       businessName: "",
       category: "",
       bio: "",
-      coverPhoto: null,
+      coverPhoto: undefined as any, // Temporary workaround for default
     },
   });
 
@@ -97,7 +97,7 @@ export default function BusinessDetailsPage() {
     reader.readAsDataURL(file);
   }
 
-  function handleDrop(e: React.DragEvent) {
+  function handleDrop(e: React.DragEvent<HTMLDivElement>) {
     e.preventDefault();
     setIsDragging(false);
     handleFile(e.dataTransfer.files[0]);
