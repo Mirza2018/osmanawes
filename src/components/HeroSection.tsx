@@ -23,8 +23,11 @@ export default function HeroSection() {
 
         <div className="flex flex-col justify-center px-8 py-20 md:px-24">
           <p className="section-eyebrow mb-4">Live queue times, near you</p>
-          <h1 className="max-w-xl text-[44px] font-black leading-none text-primary md:text-[64px]">
-            Just Q Skip It !!!
+          <h1 className="max-w-xl text-4xl md:text-[44px] font-black leading-none text-primary lg:text-[64px]">
+            Skip the wait
+          </h1>
+          <h1 className="max-w-xl text-4xl md:text-[44px] font-black leading-none text-primary lg:text-[64px]">
+            Save your time
           </h1>
           <p className="mt-6 max-w-lg text-[18px] leading-8 text-muted">
             Q Skip shows you real wait times at restaurants, bars, clubs and
@@ -56,11 +59,8 @@ export default function HeroSection() {
           </div>
         </div>
         <div className="flex justify-end">
-    
-            <HeroMap2 />
-  
+          <HeroMap2 />
         </div>
- 
       </div>
     </section>
   );

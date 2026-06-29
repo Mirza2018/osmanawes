@@ -76,9 +76,9 @@ export default function HeroMap2() {
   return (
     <div className="relative overflow-hidden min-h-[420px] w-[600px]  mt-20">
       {/* UI overlay */}
-      <div className="absolute inset-0 flex flex-col ">
+      <div className="absolute inset-0 flex flex-col mb-10 pt-10 glass-card ">
         {/* Filter pills */}
-        <div className="mx-5 mb-4 flex gap-2 flex-wrap mx-auto">
+        <div className="mx-5 mb-4 flex gap-2 flex-wrap mx-auto ">
           {filters.map(({ label, icon: Icon }) => (
             <button
               key={label}
