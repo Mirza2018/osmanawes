@@ -81,7 +81,7 @@ export function PlanSelector() {
           }
           features={basicFeatures}
           name="Basic"
-          price={<>&pound;10</>}
+          price={<>&pound;14.99</>}
         />
         <PlanCard
           action={
@@ -95,7 +95,7 @@ export function PlanSelector() {
           }
           features={proFeatures}
           name="Pro"
-          price={<>&pound;30</>}
+          price={<>&pound;29.99</>}
         />
         <BusinessKitMockup />
       </div>

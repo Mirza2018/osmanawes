@@ -3,11 +3,14 @@ import { AuthShell } from "@/components/auth-shell";
 import { QLogo } from "@/components/q-logo";
 import { buttonClasses } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { AllImages } from "@/asset/Images/AllImages";
+import Image from "next/image";
 
 export default function LoginPage() {
   return (
     <AuthShell className="max-w-[680px] px-10 py-14 md:px-16 md:py-16">
-      <QLogo markClassName="h-32 w-32" scale="lg" />
+      {/* <QLogo markClassName="h-32 w-32" scale="lg" /> */}
+      <Image src={AllImages.logo} alt="Q Skip" className="h-32 w-32" />
       <h1 className="mt-12 text-[40px] font-black text-title">Welcome back</h1>
       <p className="mt-3 text-[22px] text-muted">Log in to your Q Skip account</p>
 

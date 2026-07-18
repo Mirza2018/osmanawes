@@ -102,7 +102,7 @@ const navItems = [
 export function SiteHeader({ active }: { active?: string }) {
    const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-[#D9DCE0] backdrop-blur">
       <div className="mx-auto flex h-20 w-full max-w-360 items-center justify-between px-6 md:px-20">
         <Link href="/" aria-label="Q Skip home">
           {/* <QLogo markClassName="h-11 w-11" /> */}

@@ -123,13 +123,13 @@ export default function PricingPage() {
           <PricingCard
             features={basicFeatures}
             name="Basic"
-            price={<>&pound;10</>}
+            price={<>&pound;14.99</>}
           />
           <PricingCard
             featured
             features={proFeatures}
             name="Pro"
-            price={<>&pound;30</>}
+            price={<>&pound;29.99plan</>}
           />
         </div>
 
