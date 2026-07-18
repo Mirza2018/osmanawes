@@ -114,7 +114,7 @@ export default function Home() {
       <SiteHeader active="/" />
 
       {/* <section className="bg-[#F8FAFC]">
-        <div className="mx-auto grid max-w-[1440px] overflow-hidden md:grid-cols-[1fr_1.25fr]">
+        <div className="mx-auto grid max-w-360 overflow-hidden md:grid-cols-[1fr_1.25fr]">
           <div className="flex flex-col justify-center px-8 py-20 md:px-24">
             <p className="section-eyebrow mb-4">Live queue times, near you</p>
             <h1 className="max-w-xl text-[44px] font-black leading-none text-primary md:text-[72px]">

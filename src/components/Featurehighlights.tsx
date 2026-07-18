@@ -50,7 +50,7 @@ function FeatureItem({ icon: Icon, title, description }: Feature) {
 export default function FeatureHighlights() {
   return (
     <section className="bg-[#7BA9FF]  py-10 sm:px-10 md:py-12">
-      <div className=" grid  grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6 max-w-[1440px]  mx-auto">
+      <div className=" grid  grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6 max-w-360  mx-auto">
         {FEATURES.map((feature) => (
           <FeatureItem key={feature.title} {...feature} />
         ))}

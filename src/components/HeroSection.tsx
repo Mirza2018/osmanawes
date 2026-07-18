@@ -17,7 +17,7 @@ export default function HeroSection() {
         backgroundRepeat: "no-repeat",
       }}
     >
-      <div className="mx-auto grid max-w-[1440px] h-[calc(100vh-81px)] overflow-hidden md:grid-cols-[2fr_1.25fr] h-screen-70px">
+      <div className="mx-auto grid max-w-360 h-[calc(100vh-81px)] overflow-hidden md:grid-cols-[2fr_1.25fr] h-screen-70px">
         {/* Left content */}
 
         <div className="flex flex-col justify-center px-2 py-20 md:px-24 ">

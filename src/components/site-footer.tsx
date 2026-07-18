@@ -6,19 +6,42 @@ import { AllImages } from "@/asset/Images/AllImages";
 const footerGroups = [
   {
     title: "Product",
-    links: ["How It Works", "Q Skip Pass", "Rewards & Points", "Queue Technology", "Learn", "Trust & Safety"],
+    links: [
+      "How It Works",
+      "Q Skip Pass",
+      "Rewards & Points",
+      "Queue Technology",
+      "Learn",
+      "Trust & Safety"
+    ],
   },
   {
     title: "Business",
-    links: ["For Business", "Pricing", "Book a demo"],
+    links: [
+      "For Business",
+      "Pricing",
+      "Book a demo"
+    ],
   },
   {
     title: "Support",
-    links: ["FAQs", "Contact Us", "Book a demo", "Help centre", "Tutorials", "Support"],
+    links: [
+      "FAQs",
+      "Contact Us",
+      "Book a demo",
+      "Help centre",
+      "Tutorials",
+      "Support"
+    ],
   },
   {
     title: "Legal",
-    links: ["Terms", "Privacy", "Cookies", "Contact"],
+    links: [
+      "Terms",
+      "Privacy",
+      "Cookies",
+      "Contact"
+    ],
   },
 ];
 
@@ -33,7 +56,7 @@ function StoreBadge({ label }: { label: string }) {
 export function SiteFooter() {
   return (
     <footer className="bg-primary text-white">
-      <div className="mx-auto grid max-w-[1440px] gap-12 px-8 py-20 md:grid-cols-[1.3fr_repeat(5,1fr)] md:px-24">
+      <div className="mx-auto grid max-w-360 gap-12 px-8 py-20 md:grid-cols-[1.3fr_repeat(5,1fr)] md:px-24">
         <div className="space-y-8">
           {/* <QLogo inverted markClassName="h-14 w-14" /> */}
           <Image src={AllImages.logowhite} alt="Q Skip" className="h-14 w-14" />
@@ -63,7 +86,7 @@ export function SiteFooter() {
           </div>
         </div>
       </div>
-      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-8 pb-10 text-[16px] md:px-28">
+      <div className="mx-auto flex max-w-360 items-center justify-between px-8 pb-10 text-[16px] md:px-28">
         <p>&copy; 2026 Q Skip. All rights reserved.</p>
         <div className="flex gap-6 text-[22px] font-black">
           <span>t</span>
