@@ -1,16 +1,15 @@
-import { Apple, PlayCircle } from "lucide-react";
-import { Button, buttonClasses } from "@/components/ui/button";
-import HeroMap from "@/components/HeroMap";
-import bannerImg from "../asset/Images/banner.png";
-import Link from "next/link";
-import Image from "next/image";
 import { AllImages } from "@/asset/Images/AllImages";
-import HeroMap2 from "./HeroMap2";
+import { buttonClasses } from "@/components/ui/button";
+import Image from "next/image";
+import Link from "next/link";
+import bannerImg from "../asset/Images/banner.png";
+import HeroSideContainer from "./HeroSideContainer";
+import FeatureHighlights from "./Featurehighlights";
 
 export default function HeroSection() {
   return (
     <section
-      className="bg-[#f0f2f5] px-5"
+      className="bg-[#f0f2f5] "
       style={{
         backgroundImage: `url(${bannerImg.src})`,
         backgroundSize: "cover",
@@ -18,25 +17,27 @@ export default function HeroSection() {
         backgroundRepeat: "no-repeat",
       }}
     >
-      <div className="mx-auto grid max-w-[1440px] overflow-hidden md:grid-cols-[1.1fr_1.25fr]">
+      <div className="mx-auto grid max-w-[1440px] h-[calc(100vh-81px)] overflow-hidden md:grid-cols-[2fr_1.25fr] h-screen-70px">
         {/* Left content */}
 
-        <div className="flex flex-col justify-center px-8 py-20 md:px-24">
-          <p className="section-eyebrow mb-4">Live queue times, near you</p>
-          <h1 className="max-w-xl text-4xl md:text-[44px] font-black leading-none text-primary lg:text-[64px]">
+        <div className="flex flex-col justify-center px-2 py-20 md:px-24 ">
+          <p className="section-eyebrow mb-4 text-white!">
+            Live queue times, near you
+          </p>
+          <h1 className="max-w-xl text-4xl md:text-[44px] font-black leading-none text-primary lg:text-[80px]">
             Skip the wait
           </h1>
-          <h1 className="max-w-xl text-4xl md:text-[44px] font-black leading-none text-primary lg:text-[64px]">
+          <h1 className="max-w-xl text-4xl md:text-[44px] font-black leading-none text-primary lg:text-[80px]">
             Save your time
           </h1>
-          <p className="mt-6 max-w-lg text-[18px] leading-8 text-muted">
+          <p className="mt-6 max-w-lg text-[18px] leading-8 text-white">
             Q Skip shows you real wait times at restaurants, bars, clubs and
             venues near you before you even leave home.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-4">
             <Link
               href="/business/signup"
-              className={buttonClasses({ size: "md", className: "min-w-90" })}
+              className={buttonClasses({ size: "md", className: "min-w-44" })}
             >
               Apply For Business
             </Link>
@@ -59,9 +60,11 @@ export default function HeroSection() {
           </div>
         </div>
         <div className="flex justify-end">
-          <HeroMap2 />
+          {/* <HeroMap2 /> */}
+          <HeroSideContainer />
         </div>
       </div>
+      <FeatureHighlights/>
     </section>
   );
 }
