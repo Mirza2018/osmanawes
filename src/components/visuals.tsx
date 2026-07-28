@@ -233,8 +233,14 @@ export function BusinessKitMockup() {
     //     otherwise.
     //   </p>
     // </div>
-    <div className="w-full ">
-      <Image className="w-full" src={AllImages.businessKit} alt="" />
+    <div className="w-full  ">
+      <Image
+        className="w-full rounded-3xl"
+        width={1000}
+        height={1000}
+        src={AllImages.businessKit}
+        alt=""
+      />
     </div>
   );
 }

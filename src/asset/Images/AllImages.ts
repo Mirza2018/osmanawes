@@ -1,4 +1,4 @@
-import businessKit from "./businessKit.png";
+import businessKit from "./businessKit.jpg";
 import syphus from "./syphus.png";
 import quotient from "./quotient.png";
 import layers from "./layers.png";
@@ -20,6 +20,7 @@ import logo from "./logo.png";
 import logowhite from "./logoWhite.png";
 import appStorBadge from "./appStorBadge.png";
 import googleBadge from "./googleBadge.png";
+import signIn from "./signIn.jpg";
 
 export const AllImages = {
   businessKit,
@@ -44,4 +45,5 @@ export const AllImages = {
   logowhite,
   appStorBadge,
   googleBadge,
+  signIn,
 };

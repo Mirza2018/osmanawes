@@ -108,7 +108,7 @@ export function SiteHeader({ active }: { active?: string }) {
           {/* <QLogo markClassName="h-11 w-11" /> */}
           <Image src={AllImages.logo} alt="Q Skip" className="size-14" />
         </Link>
-        <nav className="hidden items-center gap-8 text-[16px] font-semibold text-[#555] md:flex">
+        <nav className="hidden items-center gap-8 text-[16px] font-semibold  md:flex">
           {navItems.map((item) => (
             <Link
               className={cn(
