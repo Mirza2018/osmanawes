@@ -49,7 +49,7 @@ export default function HowItWorksPage() {
       <SiteHeader active="/how-it-works" />
       <section className="bg-[#F8FAFC] py-24 text-center">
         <p className="section-eyebrow">How it works</p>
-        <h1 className="mx-auto mt-4 max-w-4xl text-[44px] font-black leading-tight text-title md:text-[56px]">
+        <h1 className="mx-auto mt-4 max-w-4xl text-[44px] font-black leading-tight text-primary md:text-[56px]">
           Everything you need to know
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-[18px] leading-8 text-review">
@@ -61,7 +61,7 @@ export default function HowItWorksPage() {
       <section className="container-q py-16">
         <div className="text-center">
           <p className="section-eyebrow">For Customers</p>
-          <h2 className="mt-3 text-[32px] font-black text-title">
+          <h2 className="mt-3 text-[32px] font-black text-primary">
             How Q Skip works for customers
           </h2>
         </div>
@@ -74,7 +74,7 @@ export default function HowItWorksPage() {
         <div className="container-q">
           <div className="text-center">
             <p className="section-eyebrow">For Business</p>
-            <h2 className="mt-3 text-[32px] font-black text-title">
+            <h2 className="mt-3 text-[32px] font-black text-primary">
               How Q Skip works for businesses
             </h2>
           </div>
@@ -86,7 +86,7 @@ export default function HowItWorksPage() {
 
       <section className="container-q py-20 text-center">
         <p className="section-eyebrow">Passcode system</p>
-        <h2 className="mt-3 text-[32px] font-black text-title">
+        <h2 className="mt-3 text-[32px] font-black text-primary">
           Simple. Secure. Instant.
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-[16px] leading-7 text-muted">
@@ -116,7 +116,7 @@ export default function HowItWorksPage() {
 
       <section className="container-q py-16 text-center">
         <p className="section-eyebrow">Business dashboard</p>
-        <h2 className="mt-3 text-[32px] font-black text-title">
+        <h2 className="mt-3 text-[32px] font-black text-primary">
           Powerful tools for your business
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-[16px] text-muted">

@@ -162,7 +162,7 @@ export default function Home() {
           </p>
           <div className="grid grid-cols-2 items-center gap-8 md:grid-cols-5">
             {partners.map((partner, index) => (
-              <div className=" font-black text-title/80" key={index + 1}>
+              <div className=" font-black text-primary/80" key={index + 1}>
                 <Image className="w-36" src={partner} alt="" />
               </div>
             ))}
@@ -172,7 +172,7 @@ export default function Home() {
 
       <section className="container-q py-16 text-center">
         <p className="section-eyebrow">How it works</p>
-        <h2 className="mt-2 text-[32px] font-black text-title">
+        <h2 className="mt-2 text-[32px] font-black text-primary">
           Queue smarter in 3 steps
         </h2>
         <div className="mt-12 grid gap-8 md:grid-cols-3">
@@ -205,8 +205,8 @@ export default function Home() {
         </div>
         <div>
           <p className="section-eyebrow">For Customers</p>
-          <h2 className="mt-3 max-w-lg text-[36px] font-black leading-tight text-title">
-            Never stand in a queue again
+          <h2 className="mt-3 max-w-lg text-[36px] font-black leading-tight text-primary">
+            Be prepared before standing in the Queue again.
           </h2>
           <p className="mt-4 max-w-xl text-[16px] leading-7 text-muted">
             See live queues, skip the line, and earn rewards at your favourite
@@ -231,7 +231,7 @@ export default function Home() {
       <section className="container-q grid items-center gap-14 py-14 md:grid-cols-[.9fr_1.1fr]">
         <div>
           <p className="section-eyebrow">For Businesses</p>
-          <h2 className="mt-3 max-w-lg text-[36px] font-black leading-tight text-title">
+          <h2 className="mt-3 max-w-lg text-[36px] font-black leading-tight text-primary">
             Turn your queue into a revenue stream
           </h2>
           <p className="mt-4 max-w-xl text-[16px] leading-7 text-muted">
@@ -267,7 +267,7 @@ export default function Home() {
       </section>
 
       <section className="container-q py-16 text-center">
-        <h2 className="text-[32px] font-black text-title">
+        <h2 className="text-[32px] font-black text-primary">
           What people are saying
         </h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
@@ -303,7 +303,7 @@ export default function Home() {
 
       <section className="container-q py-10 text-center">
         <p className="section-eyebrow">How it works</p>
-        <h2 className="mt-2 text-[32px] font-black text-title">
+        <h2 className="mt-2 text-[32px] font-black text-primary">
           Live venues on Q Skip
         </h2>
         <div className="mt-8 flex flex-wrap  gap-5">
@@ -352,7 +352,7 @@ export default function Home() {
 
       <section className="container-q py-12">
         <div className="rounded-[18px] bg-[#F8FAFC] px-8 py-14 text-center">
-          <h2 className="text-[32px] font-black text-title">
+          <h2 className="text-[32px] font-black text-primary">
             What you get with a Q Skip Pass
           </h2>
           <p className="mt-2 text-[16px] text-muted">
@@ -375,7 +375,7 @@ export default function Home() {
       </section>
 
       <section className="container-q py-14 text-center">
-        <h2 className="text-[32px] font-black text-title">
+        <h2 className="text-[32px] font-black text-primary">
           One platform.
           <br />
           Everything you need.
@@ -392,7 +392,7 @@ export default function Home() {
             >
               <Icon className="mb-6 text-current" size={24} style={{ color }} />
 
-              <h3 className="text-[18px] font-black text-title">{title}</h3>
+              <h3 className="text-[18px] font-black text-primary">{title}</h3>
 
               <ul className="mt-5 space-y-3 text-[14px] text-muted">
                 {items.map((item) => (
@@ -410,7 +410,7 @@ export default function Home() {
       <section className="overflow-hidden bg-white">
         <div className="container-q grid items-center gap-10 py-16 md:grid-cols-2">
           <div>
-            <h2 className="text-[36px] font-black text-title">
+            <h2 className="text-[36px] font-black text-primary">
               Ready to skip the wait?
             </h2>
             <p className="mt-4 max-w-md text-[18px] leading-8 text-muted">

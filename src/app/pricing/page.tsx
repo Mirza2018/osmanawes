@@ -109,7 +109,7 @@ export default function PricingPage() {
       <SiteHeader active="/pricing" />
       <section className="bg-[#F8FAFC] py-20 text-center">
         <p className="section-eyebrow">Pricing</p>
-        <h1 className="mt-5 text-[44px] font-black leading-tight text-title md:text-[56px]">
+        <h1 className="mt-5 text-[44px] font-black leading-tight text-primary md:text-[56px]">
           Simple, transparent pricing
         </h1>
         <p className="mt-4 text-[18px] font-semibold text-review">
@@ -147,7 +147,7 @@ export default function PricingPage() {
 
       <section className="bg-[#F8FAFC] py-16">
         <div className="container-q text-center">
-          <h2 className="text-[32px] font-black text-title">
+          <h2 className="text-[32px] font-black text-primary">
             Contract options
           </h2>
           <p className="mt-3 text-[18px] text-muted">
@@ -194,7 +194,7 @@ export default function PricingPage() {
 
       <section className="container-q py-20">
         <div className="text-center">
-          <h2 className="text-[36px] font-black text-title">
+          <h2 className="text-[36px] font-black text-primary">
             Frequently asked questions
           </h2>
           <p className="mt-3 text-[18px] text-review">

@@ -31,7 +31,7 @@ export default function ForBusinessPage() {
       <section className="bg-[#F8FAFC] py-24 text-center">
         <div className="container-q">
           <p className="section-eyebrow">For Businesses</p>
-          <h1 className="mx-auto mt-5 max-w-5xl text-[44px] font-black leading-tight text-title md:text-[72px]">
+          <h1 className="mx-auto mt-5 max-w-5xl text-[44px] font-black leading-tight text-primary md:text-[72px]">
             Turn your queue into revenue
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-[20px] font-semibold text-review">
@@ -47,7 +47,7 @@ export default function ForBusinessPage() {
       </section>
 
       <section className="container-q py-14">
-        <h2 className="mb-10 text-center text-[36px] font-black text-title">
+        <h2 className="mb-10 text-center text-[36px] font-black text-primary">
           Why venues choose Q Skip
         </h2>
         <div className="grid gap-6 md:grid-cols-3">
@@ -61,7 +61,7 @@ export default function ForBusinessPage() {
       </section>
 
       <section className="container-q py-8 text-center">
-        <h2 className="text-[36px] font-black text-title">Works for any venue</h2>
+        <h2 className="text-[36px] font-black text-primary">Works for any venue</h2>
         <div className="mx-auto mt-8 flex max-w-5xl flex-wrap justify-center gap-5">
           {venues.map((venue) => (
             <span
@@ -75,7 +75,7 @@ export default function ForBusinessPage() {
       </section>
 
       <section className="container-q py-14 text-center">
-        <h2 className="text-[36px] font-black text-title">
+        <h2 className="text-[36px] font-black text-primary">
           Live in under 10 minutes
         </h2>
         <div className="mt-14 grid gap-3 md:grid-cols-7">
