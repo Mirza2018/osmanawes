@@ -3,6 +3,7 @@ import { CheckIcon } from "@/components/icons";
 import { AuthShell } from "@/components/auth-shell";
 import { buttonClasses } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
+import { AllImages } from "@/asset/Images/AllImages";
 
 const businessInfo = [
   ["Business Name", "Coffee Corner"],
@@ -33,6 +34,7 @@ export default function ReviewApplicationPage() {
       className="max-w-[1180px] p-8 md:p-12"
       subtitle="Just one last step before you're all set."
       title="Review and confirm"
+       backGround={AllImages.plan}
     >
       <div className=" mx-auto w-fit rounded-[18px] border border-line bg-white soft-shadow py-10 px-20">
         <div className="space-y-5   mx-auto ">

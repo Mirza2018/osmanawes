@@ -1,5 +1,5 @@
 import { AuthShell } from "@/components/auth-shell";
-import { PlanSelector } from "@/components/plan-selector";
+import { WellcomeMessage } from "@/components/wellcome-message";
 
 export default function BusinessPlanPage() {
   return (
@@ -8,7 +8,7 @@ export default function BusinessPlanPage() {
       subtitle="Your business account has been created successfully."
       title="Welcome to Q Skip!"
     >
-      <PlanSelector />
+      <WellcomeMessage />
     </AuthShell>
   );
 }

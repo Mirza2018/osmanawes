@@ -14,6 +14,7 @@ import { AuthShell } from "@/components/auth-shell";
 import { buttonClasses } from "@/components/ui/button";
 import { Input, Textarea } from "@/components/ui/input";
 import { CloudUpload } from "lucide-react";
+import { AllImages } from "@/asset/Images/AllImages";
 
 const CATEGORIES = [
   "Restaurant",
@@ -115,6 +116,7 @@ export default function BusinessDetailsPage() {
       className="max-w-[760px] p-8 md:p-14"
       subtitle="This is what customers will see when they find you on Q Skip."
       title="Set up your business profile"
+      backGround={AllImages.details}
     >
       <div className=" mx-auto  rounded-[18px] border border-line bg-white soft-shadow w-[600px] py-10">
         <div>

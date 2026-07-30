@@ -21,6 +21,10 @@ import logowhite from "./logoWhite.png";
 import appStorBadge from "./appStorBadge.png";
 import googleBadge from "./googleBadge.png";
 import signIn from "./signIn.jpg";
+import login from "./login.jpg";
+import details from "./details.jpg";
+import plan from "./plan.jpg";
+import wellcome from "./wellcome.jpg";
 
 export const AllImages = {
   businessKit,
@@ -46,4 +50,8 @@ export const AllImages = {
   appStorBadge,
   googleBadge,
   signIn,
+  login,
+  details,
+  plan,
+  wellcome
 };

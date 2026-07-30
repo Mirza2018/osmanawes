@@ -164,19 +164,16 @@ export default function BusinessSignupPage() {
             </div>
 
             <div className=" text-center text-sm text-muted flex gap-2 justify-start items-center">
-             <Checkbox/>
-              I agree to the
+              <Checkbox />I agree to the
               <div className="flex gap-1.5">
-
-                 <Link className="font-semibold text-link" href="#">
-                Terms &amp; Conditions
-              </Link>
-              and
-              <Link className="font-semibold text-link" href="#">
-                Privacy Policy
-              </Link>
+                <Link className="font-semibold text-link" href="#">
+                  Terms &amp; Conditions
+                </Link>
+                and
+                <Link className="font-semibold text-link" href="#">
+                  Privacy Policy
+                </Link>
               </div>
-             
             </div>
 
             <button
@@ -188,6 +185,10 @@ export default function BusinessSignupPage() {
               {isSubmitting ? "Creating account…" : "Create Account"}
             </button>
           </form>
+          <p className="mt-6  text-sm text-muted px-10">Already have an account?
+            <span onClick={()=>router.push("/login")} className="font-semibold text-primary cursor-pointer "> Sign In</span> 
+
+          </p>
         </div>
       </div>
     </AuthShell>

@@ -8,7 +8,10 @@ import Image from "next/image";
 
 export default function LoginPage() {
   return (
-    <AuthShell className="max-w-[680px] px-10 py-14 md:px-16 md:py-16">
+    <AuthShell
+      className="max-w-[680px] px-10 py-14 md:px-16 md:py-16"
+      backGround={AllImages.login}
+    >
       {/* <QLogo markClassName="h-32 w-32" scale="lg" /> */}
       <div className=" mx-auto  rounded-[18px] border border-line bg-white soft-shadow w-[600px] py-10">
         <div className="space-y-5  max-w-lg mx-auto">
@@ -19,7 +22,6 @@ export default function LoginPage() {
           <p className="mt-3 text-[22px] text-muted">
             Log in to your Q Skip account
           </p>
-
           <form className="space-y-5  max-w-lg mx-auto">
             <label className="block">
               <span className="mb-3 block text-smfont-semibold text-title">
@@ -36,11 +38,11 @@ export default function LoginPage() {
                 type="password"
               />
             </label>
-            <div className="text-right">
+            {/* <div className="text-right">
               <Link className="text-[16px] font-semibold text-primary" href="#">
                 Forgot password?
               </Link>
-            </div>
+            </div> */}
             <Link
               href="/"
               className={buttonClasses({ className: "w-full", size: "lg" })}
@@ -48,13 +50,16 @@ export default function LoginPage() {
               Log in
             </Link>
           </form>
-     
-      <p className="mt-6 text-center text-[16px] text-muted">
-        Don&apos;t have an account?{" "}
-        <Link className="font-semibold text-primary" href="/business/signup">
-          Sign up
-        </Link>
-      </p>   </div>
+          <p className="mt-6 text-center text-[16px] text-muted">
+            Don&apos;t have an account?{" "}
+            <Link
+              className="font-semibold text-primary"
+              href="/business/signup"
+            >
+              Sign up
+            </Link>
+          </p>{" "}
+        </div>
       </div>
     </AuthShell>
   );
